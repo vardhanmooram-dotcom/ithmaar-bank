@@ -1,0 +1,2 @@
+# ithmaar-bank
+bank details 
